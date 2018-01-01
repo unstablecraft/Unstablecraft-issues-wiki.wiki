@@ -1,0 +1,10 @@
+- actuallyadditions block-breaker Reason: Bypassing claims
+- actuallyadditions directional block-breaker Reason: Bypassing claims
+- actuallyadditions phantom block-breaker Reason: Bypassing claims
+- Shard of laputa Reason: Lagg/Bypass
+- Dank Null  Reason: Dupe!!
+- embers block-breaker Reason: Bypass
+- almost all pumps Reason: lagg use the server ender tank for lava on color orange orange orange water is blue blue blue
+- extra utils quarry's Reason: Bugged
+- Rftools builder Reason: Lagg same as shapecards
+- imersive engineering turrets Reason: Bypass pvp
