@@ -8,3 +8,4 @@
 - extra utils quarry's Reason: Bugged
 - Rftools builder Reason: Lagg same as shapecards
 - imersive engineering turrets Reason: Bypass pvp
+- Compact machines Reason: world generation/Lagg
