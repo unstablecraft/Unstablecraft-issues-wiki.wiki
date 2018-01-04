@@ -25,4 +25,6 @@ Opens this gui
 click on the map to claim one chunk 
 or
 hold left click to claim more chunks in one go 
+![krk](http://prntscr.com/hvzrzj)
+
 
