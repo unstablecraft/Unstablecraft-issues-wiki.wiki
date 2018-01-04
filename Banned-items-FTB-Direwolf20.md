@@ -9,3 +9,4 @@
 - Rftools builder Reason: Lagg same as shapecards
 - imersive engineering turrets Reason: Bypass pvp
 - Compact machines Reason: world generation/Lagg
+- meecreep boxes Reason: Bypassing
