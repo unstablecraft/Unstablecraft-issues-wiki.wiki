@@ -4,7 +4,9 @@ oke first things first we need the FTBU buttons to show up you do yhis by pressi
 
 ![FTBU Buttons](https://user-images.githubusercontent.com/33659444/34570980-a87e2f66-f16d-11e7-9ed4-7babb6efbd85.png)
 
-Good job! now you have to make a team to be able to claim your chunks do do this click on the 3 colored puppets
+Good job! now you have to make a team to be able to claim your chunks.
+
+Click now on the 3 colored puppets
 
 ![Team button](https://user-images.githubusercontent.com/33659444/34571004-b53447ea-f16d-11e7-8eab-2c49dce0b225.png)
 
